@@ -1,0 +1,4 @@
+node_modules/
+pulsewatch.db
+pulsewatch.db-shm
+pulsewatch.db-wal
